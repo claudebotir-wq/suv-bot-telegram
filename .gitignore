@@ -1,0 +1,4 @@
+bot.env
+*.db
+__pycache__/
+*.zip

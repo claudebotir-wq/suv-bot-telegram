@@ -1,0 +1,27 @@
+# Suv bot — бесплатный Telegram-бот для доставки воды
+
+Готовый шаблон Telegram-бота для фирм доставки питьевой воды (19 л) и газа. Работает на узбекском и русском.
+
+## Что умеет
+- Регистрация клиента: язык, телефон, локация
+- Заказ воды в пару нажатий, повтор прошлого заказа
+- Заказы сразу приходят в группу курьеров с картой и кнопками статуса
+- Оплата на карту: клиент присылает чек, владелец меняет карту командой `/karta`
+- Напоминания и уведомления о незакрытых заказах
+- ИИ-ответы клиентам (Google Gemini, необязательно)
+
+## Как запустить
+1. Установите Python 3.10+.
+2. `pip install -r requirements.txt`
+3. Скопируйте `bot.env.example` в `bot.env` и впишите токен от @BotFather, id группы, цены и карту.
+4. `python bot.py` (на Windows — `start_bot.bat`).
+
+---
+
+# Suv bot — suv yetkazib berish uchun bepul Telegram-bot
+
+Ichimlik suvi (19 L) va gaz yetkazib beruvchi firmalar uchun tayyor shablon. O'zbek va rus tillarida ishlaydi.
+
+**Ishga tushirish:** `pip install -r requirements.txt`, `bot.env.example` faylini `bot.env` deb nusxalang, token va sozlamalarni yozing, keyin `python bot.py`.
+
+Muallif: ITmarkaz. Litsenziya: MIT.
