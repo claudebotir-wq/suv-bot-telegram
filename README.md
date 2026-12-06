@@ -2,6 +2,10 @@
 
 Free, open-source Telegram bot template for drinking water (19 L) and gas delivery businesses. Built with Python and aiogram 3. Languages: Uzbek and Russian.
 
+![Demo](demo.png)
+
+*Illustration of the bot flow / Пример интерфейса бота*
+
 **Features:** customer registration (language, phone, location), ordering in a few taps, repeat last order, orders sent to a courier group with map and status buttons, card payment with receipt photo, `/karta` command to change the card, reminders, optional AI replies via Google Gemini.
 
 **Quick start:** `pip install -r requirements.txt`, copy `bot.env.example` to `bot.env`, fill in your @BotFather token and settings, run `python bot.py`.
